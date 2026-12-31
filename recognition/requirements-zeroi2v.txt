@@ -1,0 +1,12 @@
+# Install a CUDA-enabled PyTorch compatible with your GPU separately.
+# These are the compatibility versions used by the supplied notebook.
+numpy==2.0.2
+scipy==1.13.1
+mmengine==0.10.7
+mmcv-lite==2.0.1
+huggingface_hub>=0.24,<1.0
+decord
+einops
+ftfy
+regex
+tqdm
